@@ -4,6 +4,8 @@ import java.util.function.BiConsumer;
 import java.util.function.BiFunction;
 import java.util.function.BiPredicate;
 import java.util.function.BinaryOperator;
+import java.util.function.Consumer;
+import java.util.function.Function;
 import java.util.function.UnaryOperator;
 
 //Print the sum of two numbers.
@@ -50,6 +52,19 @@ public class App {
 		System.out.println(rev.apply(s2));
 
 		System.out.println("==========================");
+		
+		Consumer<Integer> binary1=val1 -> System.out.println(Integer.toBinaryString(val1));
+		binary1.accept(num2); 
+		System.out.println("-----------------------------------");
+		Function<Integer, String> binary2= Integer::toBinaryString; 
+		System.out.println(binary2.apply(num2));
+		System.out.println("-----------------------------------");
+		
+		
+		
+		
+		
+		
 
 	}
 
