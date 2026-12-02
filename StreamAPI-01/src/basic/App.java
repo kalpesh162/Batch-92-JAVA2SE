@@ -1,5 +1,6 @@
 package basic;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.UnaryOperator;
@@ -41,6 +42,17 @@ public class App {
 		// Array ---> Stream
 		String arr[] = { "A", "V", "D" };
 		Stream<String> AT = Arrays.stream(arr);
+		
+		List list1 = new ArrayList();
+
+		list1.add(11);
+		list1.add(true);
+
+		list1.add(78.20);
+		list1.add("XYZ");
+		
+		
+		Stream<Object> st=list1.stream();
 
 	}
 
