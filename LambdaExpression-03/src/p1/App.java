@@ -64,6 +64,8 @@ public class App {
 		
 		Comparator<Student> byName=(s11,s22) -> s1.getName().compareTo(s2.getName());
 		
+		Comparator<Student>byName1=Student::comparingName;
+		
 		TreeSet< Student> ts=new TreeSet<Student>(byName);
 		
 		ts.add(s1);
@@ -74,10 +76,8 @@ public class App {
 
 		ts.forEach((stud) -> System.out.println(stud)) ;
 		
-		
 		ts.forEach(System.out::println);
-		
-
+	
 
 	}
 

@@ -1265,3 +1265,83 @@
 2026-12-01 10:22:54.541: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-01 10:22:54.541: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-01 10:32:41.336: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 09:42:20.346: [INFO] CurrentProfilePath: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 09:42:20.346: [INFO] Profiles total count: 1
+2026-12-02 09:42:20.347: [INFO] Profile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 09:42:20.347: [INFO] LastUsedProfileDir: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 09:42:20.347: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 09:42:20.347: [INFO] OnDoneLoading sync enabled: 0
+2026-12-02 09:42:20.347: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-02 09:42:20.347: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-02 09:42:20.347: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 09:44:08.728: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 09:47:03.452: [INFO] CurrentProfilePath: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 09:47:03.452: [INFO] Profiles total count: 1
+2026-12-02 09:47:03.452: [INFO] Profile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 09:47:03.452: [INFO] LastUsedProfileDir: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 09:47:03.452: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 09:47:03.452: [INFO] OnDoneLoading sync enabled: 0
+2026-12-02 09:47:03.452: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-02 09:47:03.452: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-02 09:47:03.452: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 09:47:12.627: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 09:50:33.508: [INFO] CurrentProfilePath: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 09:50:33.508: [INFO] Profiles total count: 1
+2026-12-02 09:50:33.508: [INFO] Profile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 09:50:33.508: [INFO] LastUsedProfileDir: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 09:50:33.508: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 09:50:33.508: [INFO] OnDoneLoading sync enabled: 0
+2026-12-02 09:50:33.508: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-02 09:50:33.508: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-02 09:50:33.508: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 09:50:33.635: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 09:52:10.352: [INFO] CurrentProfilePath: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 09:52:10.352: [INFO] Profiles total count: 1
+2026-12-02 09:52:10.352: [INFO] Profile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 09:52:10.352: [INFO] LastUsedProfileDir: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 09:52:10.352: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 09:52:10.352: [INFO] OnDoneLoading sync enabled: 0
+2026-12-02 09:52:10.352: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-02 09:52:10.352: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-02 09:52:10.352: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 09:52:12.668: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 10:04:40.547: [INFO] CurrentProfilePath: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 10:04:40.547: [INFO] Profiles total count: 1
+2026-12-02 10:04:40.547: [INFO] Profile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 10:04:40.547: [INFO] LastUsedProfileDir: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 10:04:40.547: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 10:04:40.547: [INFO] OnDoneLoading sync enabled: 0
+2026-12-02 10:04:40.547: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-02 10:04:40.547: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-02 10:04:40.547: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 10:04:40.666: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 10:06:07.749: [INFO] CurrentProfilePath: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 10:06:07.749: [INFO] Profiles total count: 1
+2026-12-02 10:06:07.749: [INFO] Profile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 10:06:07.749: [INFO] LastUsedProfileDir: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 10:06:07.749: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 10:06:07.749: [INFO] OnDoneLoading sync enabled: 0
+2026-12-02 10:06:07.749: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-02 10:06:07.749: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-02 10:06:07.749: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 10:07:49.279: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 10:08:46.580: [INFO] CurrentProfilePath: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 10:08:46.580: [INFO] Profiles total count: 1
+2026-12-02 10:08:46.580: [INFO] Profile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 10:08:46.580: [INFO] LastUsedProfileDir: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 10:08:46.580: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 10:08:46.580: [INFO] OnDoneLoading sync enabled: 0
+2026-12-02 10:08:46.580: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-02 10:08:46.580: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-02 10:08:46.580: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 10:08:46.719: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 10:09:54.779: [INFO] CurrentProfilePath: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 10:09:54.779: [INFO] Profiles total count: 1
+2026-12-02 10:09:54.779: [INFO] Profile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 10:09:54.779: [INFO] LastUsedProfileDir: D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-02 10:09:54.779: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Java-WorkSpace-JPA92\Batch-92-JAVA2SE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T10:20:30.678Z
+2026-12-02 10:09:54.779: [INFO] OnDoneLoading sync enabled: 0
+2026-12-02 10:09:54.779: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-02 10:09:54.779: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-02 10:09:54.779: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-02 10:21:23.169: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

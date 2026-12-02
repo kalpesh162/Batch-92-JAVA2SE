@@ -40,6 +40,10 @@ public class Student implements Comparable<Student> {
 		this.marks = marks;
 	}
 
+	public int comparingName(Student s2) {
+		return this.name.compareTo(s2.name);
+	}
+
 	@Override
 	public String toString() {
 		return "Student [id=" + id + ", name=" + name + ", marks=" + marks + "] \n";
