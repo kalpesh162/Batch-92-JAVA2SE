@@ -3,6 +3,8 @@ package p1;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import java.util.stream.Collectors;
+import static java.util.stream.Collectors.toList;
 
 public class App01 {
 	
@@ -38,6 +40,20 @@ public class App01 {
 		
 		System.out.println("---------------------------------------");
 		
+		  List<String>listWithR=friends.stream()
+									   .map(String::toUpperCase)
+								       .filter((String n) -> n.startsWith("R"))
+								       .collect(Collectors.toList());
+									
+									
+		System.out.println("---------------------------------------");
+		 List<String>list1WithR=friends.stream()
+									   .map(String::toUpperCase)
+								       .filter((String n) -> n.startsWith("R"))
+								       .collect(toList());
+									
+		
+		 
 		
 		
 	}
